@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Kanban Workspace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">✓</span>
+            <h1>TaskFlow</h1>
+        </div>
+        <p>Organize your work. Achieve your goals.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome-section">
+            <div>
+                <h2>My Workspace</h2>
+                <p>Manage your tasks and track your progress.</p>
+            </div>
+            <span class="workspace-label">My Kanban Board</span>
+        </section>
+
+        <section class="add-task-section">
+            <h2>Add a New Task</h2>
+
+            <form class="task-form">
+                <input
+                    type="text"
+                    id="task-title"
+                    class="task-input"
+                    placeholder="What needs to be done?"
+                    aria-label="Task title"
+                >
+
+                <select id="task-priority" class="priority-select">
+                    <option value="low">Low Priority</option>
+                    <option value="medium">Medium Priority</option>
+                    <option value="high">High Priority</option>
+                </select>
+
+                <button type="button" class="add-task-btn">
+                    + Add Task
+                </button>
+            </form>
+        </section>
+
+        <section class="kanban-board">
+
+            <!-- TO DO -->
+            <div class="column">
+                <div class="column-header">
+                    <div class="column-title">
+                        <span class="status-dot todo-dot"></span>
+                        <h3>To Do</h3>
+                    </div>
+                    <span class="task-count">2</span>
+                </div>
+
+                <div class="task-list">
+
+                    <article class="task-card">
+                        <span class="priority priority-high">High</span>
+                        <h4 class="task-title">Complete Portfolio Website</h4>
+                        <p class="task-description">
+                            Design and develop a personal portfolio.
+                        </p>
+                        <div class="task-footer">
+                            <span>📅 Dec 26, 2026</span>
+                        </div>
+                    </article>
+
+                    <article class="task-card">
+                        <span class="priority priority-medium">Medium</span>
+                        <h4 class="task-title">Learn JavaScript Basics</h4>
+                        <p class="task-description">
+                            Practice functions, arrays and objects.
+                        </p>
+                        <div class="task-footer">
+                            <span>📅 Dec 28, 2026</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+            <!-- IN PROGRESS -->
+            <div class="column">
+                <div class="column-header">
+                    <div class="column-title">
+                        <span class="status-dot progress-dot"></span>
+                        <h3>In Progress</h3>
+                    </div>
+                    <span class="task-count">2</span>
+                </div>
+
+                <div class="task-list">
+
+                    <article class="task-card">
+                        <span class="priority priority-high">High</span>
+                        <h4 class="task-title">Build TaskFlow Project</h4>
+                        <p class="task-description">
+                            Create a responsive Kanban board.
+                        </p>
+                        <div class="task-footer">
+                            <span>📅 Dec 25, 2026</span>
+                        </div>
+                    </article>
+
+                    <article class="task-card">
+                        <span class="priority priority-low">Low</span>
+                        <h4 class="task-title">Explore CSS Grid</h4>
+                        <p class="task-description">
+                            Practice modern CSS layouts.
+                        </p>
+                        <div class="task-footer">
+                            <span>📅 Dec 30, 2026</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+            <!-- DONE -->
+            <div class="column">
+                <div class="column-header">
+                    <div class="column-title">
+                        <span class="status-dot done-dot"></span>
+                        <h3>Done</h3>
+                    </div>
+                    <span class="task-count">2</span>
+                </div>
+
+                <div class="task-list">
+
+                    <article class="task-card">
+                        <span class="priority priority-low">Low</span>
+                        <h4 class="task-title">Create GitHub Account</h4>
+                        <p class="task-description">
+                            Set up GitHub for development projects.
+                        </p>
+                        <div class="task-footer">
+                            <span>📅 Dec 20, 2026</span>
+                        </div>
+                    </article>
+
+                    <article class="task-card">
+                        <span class="priority priority-medium">Medium</span>
+                        <h4 class="task-title">Learn HTML Basics</h4>
+                        <p class="task-description">
+                            Understand HTML tags and structure.
+                        </p>
+                        <div class="task-footer">
+                            <span>📅 Dec 21, 2026</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 TaskFlow | Built with HTML & CSS</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
